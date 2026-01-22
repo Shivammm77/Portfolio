@@ -17,7 +17,7 @@ const Portfolio = () => {
         title: "Talk To Tube", // [cite: 17]
         desc: "Engineered a RAG-based video analysis pipeline using Meta Llama 3 8B to extract YouTube transcripts and generate context-aware summaries.", // [cite: 19]
         tech: ["LangChain", "FastAPI", "Llama 3", "Groq"], // [cite: 19]
-        github: "https://github.com/Shivammm77/talktotube",
+        github: "https://github.com/Shivammm77/Talk-To-Tube-Project",
         img: talktotube // Add your image path here
       },
       {
